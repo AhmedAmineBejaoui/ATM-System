@@ -1,0 +1,11 @@
+# Java build output
+**/build/
+**/dist/
+**/*.class
+
+# NetBeans machine-local configuration
+**/nbproject/private/
+
+# IDE and operating-system files
+**/.DS_Store
+**/Thumbs.db
